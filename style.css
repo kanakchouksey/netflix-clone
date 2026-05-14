@@ -1,0 +1,567 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+}
+
+body {
+  background-color: black;
+}
+
+.main {
+  background-image: url("assets/pg.jpg");
+  height: 100vh;
+  width: 100%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.main .box {
+  height: 100vh;
+  width: 100%;
+  opacity: 0.55;
+  background-color: black;
+  position: absolute;
+  top: 0;
+}
+
+nav {
+  display: flex;
+  max-width: 80vw;
+  margin: auto;
+  justify-content: space-between;
+  align-items: center;
+  height: 92px;
+}
+
+nav img {
+  height: 40px;
+  width: auto;
+  color: rgb(229, 9, 20);
+  position: relative;
+  z-index: 10;
+}
+
+nav .flex {
+  display: flex;
+  gap: 10px;
+}
+
+nav button {
+  position: relative;
+  z-index: 10;
+  height: 32px;
+  width: 76px;
+}
+
+.hero {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* Center align all items horizontally */
+  justify-content: center;
+  /* Center align all items vertically */
+  color: white;
+  position: relative;
+  z-index: 10;
+  font-family: "Kanit", sans-serif;
+  gap: 23px;
+  padding: 30px;
+}
+
+.hero-special {
+  font-weight: 900;
+  font-size: 48px;
+  text-align: center;
+}
+
+.hero-other {
+  font-weight: bolder;
+
+
+
+
+  font-size: 100px;
+  text-align: center;
+}
+
+
+
+.btn {
+  height: 32px;
+  width: 126px;
+  font-weight: 400px;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.5);
+  border: 0.05px solid white;
+  border-radius: 5px;
+  cursor: pointer;
+
+}
+
+.btn-red-sn {
+  height: 32px;
+  width: 76px;
+  background-color: red;
+  color: white;
+  border-radius: 5px;
+  border-color: red;
+  margin-left: 23px;
+}
+
+.red-btn {
+  height: 56px;
+  width: 213px;
+  background-color: red;
+  border: 0 solid red;
+  border-radius: 2px;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bolder;
+}
+
+#email {
+  height: 38px;
+  width: 364px;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border-radius: 3px;
+  padding: 10px;
+  font-weight: 400px;
+  border: 0.1px solid white;
+  line-height: 1.5;
+}
+
+#sfd {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* Center align items horizontally */
+  justify-content: center;
+  /* Center align items vertically */
+  text-align: center;
+  /* Center text inside h2 and p */
+}
+
+#sfd p {
+  margin-top: 16px;
+  font-size: 24px;
+  text-align: left;
+}
+
+/* Flex container for input and button */
+.hero div {
+  display: flex;
+  align-items: center;
+  /* Center align items horizontally */
+  gap: 10px;
+  /* Space between input and button */
+  width: auto;
+  /* Allow the container to adjust to content */
+}
+
+#email {
+  flex-grow: 1;
+  /* Allow the input to take up available space */
+}
+
+.red-btn {
+  flex-shrink: 0;
+  /* Prevent the button from shrinking */
+}
+
+.separation {
+  height: 6px;
+  background-color: rgb(76, 73, 73);
+}
+
+.first {
+  display: flex;
+  justify-content: center;
+  max-width: 70vw;
+  margin: auto;
+  color: white;
+  align-items: center;
+}
+
+.first h2 {
+  font-size: 48px;
+  font-weight: 900;
+}
+
+.first p {
+  font-size: 24px;
+  font-weight: 400;
+
+}
+
+.secimg {
+  position: relative;
+  width: 30vw;
+  /* Ensure the container maintains the same width as the image */
+  height: auto;
+  /* This will make the height adjust based on the aspect ratio of the content */
+}
+
+.secimg img {
+  width: 100%;
+  /* Adjust to the full width of the container */
+  position: relative;
+  z-index: 10;
+}
+
+.secimg video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+ 
+  object-fit: cover;
+  /* Ensures the video covers the entire container */
+  z-index: 1;
+}
+
+
+.separation2 {
+  height: 6px;
+  background-color: rgb(76, 73, 73);
+}
+
+.second {
+  display: flex;
+  justify-content: space-between;
+  max-width: 70vw;
+  height: 595px;
+  margin: auto;
+  color: white;
+  align-items: center;
+  background-color: #000;
+  /* Add a background color for contrast */
+
+}
+
+.second h3 {
+  font-size: 48px;
+  font-weight: 900px;
+
+}
+
+.second p {
+  font-size: 24px;
+  font-weight: 400px;
+
+}
+
+.image2 {
+  width: 100%;
+  position: relative;
+
+}
+
+.overlaybox {
+  display: flex;
+  height: 104px;
+  width: 326px;
+
+  border: 0.1px solid white;
+  position: absolute;
+  bottom: 8%;
+
+  border-radius: 0.75rem;
+  margin-left: 150px;
+  background-color: #000;
+
+}
+
+.overlaybox img {
+  height: 80px;
+  width: 57px;
+  align-self: center;
+  padding-left: 10px;
+}
+
+.separation3 {
+  height: 6px;
+  background-color: rgb(76, 73, 73);
+}
+
+
+.third {
+  display: flex;
+  justify-content: center;
+  max-width: 70vw;
+  margin: auto;
+  color: white;
+  align-items: center;
+}
+
+
+.third h4 {
+  font-size: 3rem;
+  font-weight: 900;
+}
+
+.third p {
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+
+.thirdimg {
+  position: relative;
+  width: 30vw;
+  /* Ensure the container maintains the same width as the image */
+  height: auto;
+  /* This will make the height adjust based on the aspect ratio of the content */
+}
+
+
+.thirdimg img {
+  width: 100%;
+  /* Adjust to the full width of the container */
+  position: relative;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.thirdimg video {
+ 
+ 
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+
+ 
+  object-fit: cover;
+  /* Ensures the video covers the entire container */
+  z-index: 1;
+}
+
+
+
+
+.separation4 {
+  height: 6px;
+  background-color: rgb(76, 73, 73);
+}
+
+.fourth {
+  display: flex;
+  justify-content: center;
+  max-width: 70vw;
+  margin: auto;
+  color: white;
+  align-items: center;
+}
+
+.fourth h5 {
+  font-size: 3rem;
+  font-weight: 900;
+}
+
+.fourth p {
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+
+.separation5 {
+  height: 6px;
+  background-color: rgb(76, 73, 73);
+}
+
+.fifth {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+
+}
+
+.fifth h2 {
+  font-size: 48px;
+  font-weight: 1000px;
+  margin-top: 44px;
+  margin-bottom: 44px;
+
+}
+
+.fifth div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 24px;
+  font-weight: 500px;
+
+
+  text-align: left;
+  padding-left: 10px;
+  margin-bottom: 10px;
+  height: 84px;
+  width: 1204px;
+
+  text-align: left;
+  background-color: rgb(76, 73, 73);
+  color: white;
+}
+
+
+.fifth div p {
+  height: 34px;
+  font-weight: 400px;
+}
+
+.fifth div svg {
+  height: 36px;
+  width: 36px;
+  margin-right: 45px;
+}
+
+.fifth h3{
+  height: 34px;
+  width: 920px;
+  margin-top: 45px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+ 
+ 
+  font-size: 20px;
+  font-weight: 400px;
+}
+  #input {
+    display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 55px;
+  
+  }
+
+  
+#email2 {
+  height: 38px;
+  width: 364px;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border-radius: 3px;
+  padding: 10px;
+  font-weight: 400px;
+  border: 0.1px solid white;
+  line-height: 1.5;
+  margin-right: 10px;
+}
+
+
+.separation6 {
+  height: 6px;
+  background-color: rgb(76, 73, 73);
+}
+
+footer {color:white;
+  margin-bottom: 85px;
+ 
+}
+
+.footerlist{
+  display: flex;
+
+ 
+}
+ a{
+  text-decoration: none;
+  color: white;
+  text-decoration: underline;
+}
+.footerlist li{
+  height: 18px;
+  width: 298px;
+  margin:16px 0px 0px 12px;
+}
+select{height: 32px;
+       width: 126px;
+       padding: 6px 36px;
+       margin:16px 0px 0px 12px;
+       color: white;
+       background: black;
+      }
+      
+      .last{
+        margin:16px 0px 0px 12px;
+    
+
+      }
+/* Media Queries for Responsiveness */
+
+@media (max-width: 1024px) {
+  .hero-special {
+    font-size: 36px;
+  }
+
+  .hero-other {
+    font-size: 80px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-special {
+    font-size: 24px;
+  }
+
+  .hero-other {
+    font-size: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  nav {
+    flex-direction: row;
+    height: auto;
+  }
+
+  nav img {
+    width: 50%;
+  }
+
+  nav .flex {
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  nav button {
+    width: 100%;
+  }
+
+  .hero-special {
+    font-size: 18px;
+  }
+
+  .hero-other {
+    font-size: 40px;
+  }
+
+  .red-btn {
+    font-size: 1rem;
+  }
+
+  .hero div {
+    flex-direction: column;
+    /* Stack input and button vertically on smaller screens */
+    align-items: stretch;
+    /* Stretch items to full width */
+  }
+
+  #email,
+  .red-btn {
+    width: 100%;
+  }
+}
